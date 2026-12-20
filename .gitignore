@@ -1,0 +1,18 @@
+# Local settings, engine paths, package caches, private source history
+/local.json
+/.venv/
+node_modules/
+__pycache__/
+*.pyc
+/.cache/
+/archive/
+/work/
+/build/
+/dist/
+/outputs/
+/undo-log.txt
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

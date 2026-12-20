@@ -1,0 +1,11 @@
+name = @NAME@
+version = @VERSION@
+description = "独立生存角色"
+author = "Local"
+api_version = 10
+dst_compatible = true
+all_clients_require_mod = true
+client_only_mod = false
+icon_atlas = "modicon.xml"
+icon = "modicon.tex"
+server_filter_tags = { "@ID@", "character" }

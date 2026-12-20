@@ -1,0 +1,5 @@
+{
+  "python": ".venv/Scripts/python.exe",
+  "game": "D:/SteamLibrary/steamapps/common/Don't Starve Together",
+  "converter": "D:/SteamLibrary/steamapps/common/Don't Starve Mod Tools/mod_tools/tools/bin/TextureConverter.exe"
+}

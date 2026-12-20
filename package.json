@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "fengari": "0.1.5"
+  },
+  "name": "dst-character-workshop",
+  "private": true,
+  "scripts": {
+    "test": "node tools/test-templates.cjs"
+  }
+}
